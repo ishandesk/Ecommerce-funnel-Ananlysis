@@ -1,0 +1,5 @@
+-- MySQL compatibility notes:
+-- 1) Replace DATE_TRUNC('month', ts) with DATE_FORMAT(ts, '%Y-%m-01')
+-- 2) Casts like ::date can be replaced by DATE(ts)
+-- 3) Use DECIMAL instead of NUMERIC where needed
+-- 4) Use ROUND(SUM(purchased) / NULLIF(SUM(viewed),0) * 100, 2) (be careful with integer division)
